@@ -1,0 +1,12 @@
+cargo-features = ["edition2024"]
+
+[package]
+name = "pxsol-ss"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+solana-program = "1.18.0"
+
+[lib]
+crate-type = ["cdylib", "lib"]

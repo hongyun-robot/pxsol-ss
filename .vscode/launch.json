@@ -1,0 +1,70 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "load",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/start.py", // 指向你的 start.py 文件
+            "args": [
+                "load"
+            ], // 如需传参可在这里添加，比如 ["--arg1", "value1"]
+            "python": "python3.14", // 自动识别选中的 Python 解释器
+            "pythonArgs": [],
+            "console": "integratedTerminal", // 在 VS Code 集成终端输出（便于看日志）
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}", // 运行目录为项目根目录（确保能找到 target/deploy 文件夹）
+            "stopOnEntry": false, // 启动时不自动断点，直接运行
+            "envFile": "${workspaceFolder}/.env" // 可选：读取项目根目录的 .env 文件（存放私密配置）
+        },
+        {
+            "name": "deploy",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/start.py", // 指向你的 start.py 文件
+            "args": [
+                "deploy"
+            ], // 如需传参可在这里添加，比如 ["--arg1", "value1"]
+            "python": "python3.14", // 自动识别选中的 Python 解释器
+            "pythonArgs": [],
+            "console": "integratedTerminal", // 在 VS Code 集成终端输出（便于看日志）
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}", // 运行目录为项目根目录（确保能找到 target/deploy 文件夹）
+            "stopOnEntry": false, // 启动时不自动断点，直接运行
+            "envFile": "${workspaceFolder}/.env" // 可选：读取项目根目录的 .env 文件（存放私密配置）
+        },
+        {
+            "name": "update",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/start.py", // 指向你的 start.py 文件
+            "args": [
+                "update"
+            ], // 如需传参可在这里添加，比如 ["--arg1", "value1"]
+            "python": "python3.14", // 自动识别选中的 Python 解释器
+            "pythonArgs": [],
+            "console": "integratedTerminal", // 在 VS Code 集成终端输出（便于看日志）
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}", // 运行目录为项目根目录（确保能找到 target/deploy 文件夹）
+            "stopOnEntry": false, // 启动时不自动断点，直接运行
+            "envFile": "${workspaceFolder}/.env" // 可选：读取项目根目录的 .env 文件（存放私密配置）
+        },
+        {
+            "name": "Python: 调试 pxsol 部署脚本",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/start.py",
+            "args": [],
+            "python": "${command:python.interpreterPath}",
+            "console": "integratedTerminal",
+            "justMyCode": false, // 允许调试第三方库（比如 pxsol 源码）
+            "cwd": "${workspaceFolder}",
+            "stopOnEntry": false,
+            "env": {
+                "SOLANA_RPC_URL": "http://127.0.0.1:8899"
+            },
+            "envFile": "${workspaceFolder}/.env",
+            "gevent": false
+        }
+    ]
+}
